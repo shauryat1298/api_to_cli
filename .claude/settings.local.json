@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.rs)",
+      "WebFetch(domain:crates.io)",
+      "Bash(cargo init:*)",
+      "Bash(cargo build:*)",
+      "Bash(curl -sL \"https://petstore3.swagger.io/api/v3/openapi.json\" -o petstore.json)",
+      "Bash(cargo run:*)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d[''''base_url'''']\\)\")"
+    ]
+  }
+}
